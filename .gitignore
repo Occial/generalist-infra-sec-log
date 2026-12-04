@@ -1,0 +1,50 @@
+# Private notes, handoff ledger, paid-course notes, intake dump, passwords & raw pcaps (NEVER commit)
+.local-notes/
+*.secret
+*.bak
+
+# Environment variables & API keys (Gemini, AWS, Azure, GCP, DB credentials)
+.env
+.env.*
+!.env.example
+
+# Cryptographic keys & certificates
+*.pem
+*.key
+*.p12
+id_ed25519*
+id_rsa*
+
+# Terraform / OpenTofu state & variable files (may contain secrets/account IDs)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Local databases & raw packet captures (sanitized .pkt topologies ARE committed in projects/)
+*.db
+*.sqlite
+*.sqlite3
+*.pcap
+*.pcapng
+
+# Virtualization & OS images
+*.vhdx
+*.vhd
+*.vmdk
+*.vmem
+*.vmsn
+*.vmx
+*.ova
+*.ovf
+*.iso
+
+# Python / OS clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
